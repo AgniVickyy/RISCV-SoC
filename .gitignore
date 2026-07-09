@@ -1,0 +1,10 @@
+# build / simulation artifacts
+sim/build/
+sim/obj_dir/
+obj_dir/
+*.vvp
+*.vcd
+tests/failing/
+__pycache__/
+*.pyc
+.DS_Store
